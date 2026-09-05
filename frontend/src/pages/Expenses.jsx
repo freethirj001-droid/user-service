@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react'
-import api from '../api'
+import api from '../lib/http'
 import { Plus, Trash2 } from 'lucide-react'
 
 const CATEGORIES = ['FOOD', 'TRAVEL', 'BILLS', 'SHOPPING', 'ENTERTAINMENT', 'HEALTH', 'EDUCATION', 'OTHER']

@@ -2,7 +2,7 @@ import { NavLink, Outlet, useNavigate } from 'react-router-dom'
 import { Bell, LayoutDashboard, LogOut, PiggyBank, Receipt, UserRound, Wallet } from 'lucide-react'
 import { useAuth } from '../context/AuthContext'
 import { useEffect, useState } from 'react'
-import api from '../api'
+import api from '../lib/http'
 
 const links = [
   { to: '/', label: 'Dashboard', icon: LayoutDashboard },

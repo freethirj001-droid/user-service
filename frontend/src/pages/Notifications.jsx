@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react'
-import api from '../api'
+import api from '../lib/http'
 
 export default function Notifications() {
   const [items, setItems] = useState([])
