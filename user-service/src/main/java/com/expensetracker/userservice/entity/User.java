@@ -27,11 +27,15 @@ public class User {
     private String email;
 
     @Column(nullable = false)
-    private String password; // stored as BCrypt hash, never plain text
+    private String password;
 
     @Builder.Default
     @Column(nullable = false)
-    private String role = "USER"; // USER or ADMIN
+    private String role = "USER";
+
+    @Builder.Default
+    @Column(nullable = false)
+    private String currency = "USD";
 
     @Builder.Default
     @Column(nullable = false, updatable = false)

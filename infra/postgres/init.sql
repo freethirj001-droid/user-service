@@ -1,0 +1,4 @@
+CREATE DATABASE userdb;
+CREATE DATABASE expensedb;
+CREATE DATABASE budgetdb;
+CREATE DATABASE notificationdb;

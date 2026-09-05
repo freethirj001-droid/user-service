@@ -1,0 +1,16 @@
+spring:
+  autoconfigure:
+    exclude: []
+  data:
+    redis:
+      host: ${REDIS_HOST:redis}
+      port: 6379
+
+app:
+  expense-service-url: ${EXPENSE_SERVICE_URL:http://expense-service:8082}
+
+eureka:
+  client:
+    enabled: true
+    service-url:
+      defaultZone: ${EUREKA_URL:http://discovery-server:8761/eureka/}
