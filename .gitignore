@@ -1,0 +1,32 @@
+# Maven
+**/target/
+**/.mvn/wrapper/maven-wrapper.jar
+
+# IDE
+.idea/
+*.iml
+.vscode/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Java
+*.class
+*.log
+*.jar
+*.war
+hs_err_pid*
+
+# H2 data
+**/data/
+
+# Node
+frontend/node_modules/
+frontend/dist/
+frontend/.env.local
+
+# Env secrets
+.env
+.env.local
